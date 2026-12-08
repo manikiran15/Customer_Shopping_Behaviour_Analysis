@@ -17,8 +17,7 @@ Project Workflow
 🛠️ How to Use This Project
 1. Clone the repository
 
-git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-cd customer-trends-data-analysis-SQL-Python-PowerBI
+https://github.com/manikiran15/Customer_Shopping_Behaviour_Analysis/edit/main/README.md
 
 2. Open Customer_Shopping_Behavior_Analysis.ipynb notebook
 
